@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Attendance Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Attendance Management System</h1>
+
+  <section class="card">
+    <h2>Add Student</h2>
+    <input type="text" id="student-name" placeholder="Name">
+    <input type="text" id="student-id" placeholder="ID">
+    <button onclick="addStudent()">Add</button>
+  </section>
+
+  <section class="card">
+    <h2>Take Attendance</h2>
+    <input type="date" id="attendance-date">
+    <div id="student-list"></div>
+    <button onclick="submitAttendance()">Submit</button>
+  </section>
+
+  <section class="card">
+    <h2>Attendance History</h2>
+    <input type="text" id="search-name" placeholder="Search by name" oninput="renderHistory()">
+    <input type="date" id="filter-date" onchange="renderHistory()">
+    <table id="history-table">
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Student ID</th>
+          <th>Name</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
